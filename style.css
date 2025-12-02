@@ -1,0 +1,404 @@
+/* ======== RESET & BASE ======== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.section__title {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  text-align: center;
+  position: relative;
+}
+
+.section__title::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #0077ff, #00c6ff);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -12px;
+  border-radius: 2px;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #0077ff, #00c6ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ======== BUTTON ======== */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.btn--primary {
+  background: linear-gradient(90deg, #0077ff, #00c6ff);
+  color: #fff;
+  box-shadow: 0 8px 20px -6px #0077ff;
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px -6px #0077ff;
+}
+
+.btn--light {
+  background: #fff;
+  color: #0077ff;
+}
+
+.btn--light:hover {
+  background: #f0f0f0;
+}
+
+/* ======== HERO  ======== */
+.hero {
+  background: #9fdff8;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero__title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero__desc {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.hero__img {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 119, 255, .15);
+}
+
+.hero__img .slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero__img .slide.active {
+  opacity: 1;
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, .45);
+  color: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.slide-btn:hover {
+  background: rgba(0, 0, 0, .65);
+}
+
+.slide-btn--prev {
+  left: 12px;
+}
+
+.slide-btn--next {
+  right: 12px;
+}
+
+/* ======== ABOUT ======== */
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about__img img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, .08);
+}
+
+.about__list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.about__list li {
+  padding-left: 28px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.about__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  background: #0077ff;
+  border-radius: 50%;
+}
+
+.about__stats {
+  display: flex;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat__num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0077ff;
+}
+
+.stat__label {
+  font-size: .9rem;
+  color: #555;
+}
+
+/* ======== SERVICES ======== */
+.services {
+  background: #9fdff8;
+}
+
+.service__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.service__card {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  padding: 40px 24px;
+  text-align: center;
+  transition: .3s;
+}
+
+.service__card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, .08);
+}
+
+.service__icon {
+  width: 48px;
+  height: 48px;
+  fill: #0077ff;
+  margin-bottom: 20px;
+}
+
+.service__card h3 {
+  margin-bottom: 12px;
+  font-size: 1.25rem;
+}
+
+.service__card p {
+  color: #666;
+  font-size: .95rem;
+}
+
+.workflow {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.workflow ol {
+  display: inline-block;
+  text-align: left;
+  margin-top: 10px;
+}
+
+/* ======== CTA ======== */
+.cta {
+  background: #fff;
+  color: #000000;
+  text-align: center;
+}
+
+.cta__box {
+  max-width: 680px;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.cta p {
+  margin-bottom: 30px;
+  opacity: .9;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+
+  .hero__grid,
+  .about__grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero__title {
+    font-size: 2.2rem;
+  }
+
+  .section__title {
+    font-size: 1.8rem;
+  }
+}
+
+/* ===== POPUP CTA ===== */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s;
+  z-index: 999;
+}
+
+.popup-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popup-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 32px;
+  max-width: 420px;
+  width: 100%;
+  position: relative;
+  transform: scale(.9);
+  transition: transform .3s;
+}
+
+.popup-overlay.show .popup-box {
+  transform: scale(1);
+}
+
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+}
+
+.popup-title {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.popup-desc {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+#ctaForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#ctaForm input,
+#ctaForm textarea {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.cta__gift {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #ffdf00;
+}
+
+.site-footer {
+  background: #0a0a0a;
+  color: #ccc;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}

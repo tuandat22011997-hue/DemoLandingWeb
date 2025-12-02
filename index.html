@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuDaWeb – Thiết kế Web Hiện đại</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- 1. HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 class="hero__title">Thiết kế Web <span class="gradient">Hiện đại</span></h1>
+        <p class="hero__desc">100 % custom, tối ưu tốc độ, SEO friendly và hoàn toàn responsive. Hơn
+          <strong>250+</strong> dự án đã được giao thành công.
+        </p>
+        <p class="hero__extra">
+          Chúng tôi giúp doanh nghiệp vượt qua “rào cản kỹ thuật” chỉ trong 7 ngày:
+          thiết kế độc quyền, bảo hành trọn đời, hỗ trợ marketing kèm theo.
+          Từ landing page, bán hàng, booking, blog – đều được tối ưu 90+ điểm PageSpeed,
+          chuẩn SEO Core Web Vitals và sẵn sàng scale khi traffic tăng đột biến.
+        </p>
+        <a href="#about" class="btn btn--primary">Khám phá ngay</a>
+      </div>
+
+      <!-- ===== HERO SLIDESHOW ===== -->
+      <div class="hero__img">
+        <img src="img/hero1.webp" alt="Hero 1" class="slide active">
+        <img src="img/hero2.webp" alt="Hero 2" class="slide">
+        <img src="img/hero3.webp" alt="Hero 3" class="slide">
+
+        <!-- Nút điều khiển -->
+        <button class="slide-btn slide-btn--prev" aria-label="Previous">&#10094;</button>
+        <button class="slide-btn slide-btn--next" aria-label="Next">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section__title">Tại sao chọn TuDaWeb?</h2>
+
+      <div class="about__grid">
+        <div class="about__img">
+          <img src="img/about.webp" alt="About us">
+        </div>
+
+        <div class="about__text">
+          <p>
+            Chúng tôi không dùng template có sẵn. Mọi dòng code được viết từ đầu,
+            đảm bảo <strong>90+ điểm PageSpeed</strong>, tương thích mọi thiết bị và dễ dàng mở rộng.
+          </p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">250+</span>
+              <span class="stat__label">Dự án hoàn thành</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">97 %</span>
+              <span class="stat__label">Khách hàng hài lòng</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">6</span>
+              <span class="stat__label">Tháng bảo hành</span>
+            </div>
+          </div>
+          <ul class="about__list">
+            <li>Thiết kế độc quyền, đậm chất thương hiệu</li>
+            <li>Bảo trì & cập nhật miễn phí 6 tháng</li>
+            <li>Tối ưu SEO On-page từ bước đầu</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES -->
+  <section class="services">
+    <div class="container">
+      <h2 class="section__title">Dịch vụ của chúng tôi</h2>
+      <div class="service__grid">
+        <article class="service__card">
+          <svg class="service__icon" viewBox="0 0 24 24">
+            <path d="M12 2l-10 5v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z" />
+          </svg>
+          <h3>Thiết kế Web</h3>
+          <p>Wireframe, UI/UX, prototype và design system thống nhất.</p>
+        </article>
+
+        <article class="service__card">
+          <svg class="service__icon" viewBox="0 0 24 24">
+            <path
+              d="M13 2.05v3.03c3.39.49 6 3.39 6 6.92 0 .9-.18 1.75-.48 2.54l2.6 1.53c.56-1.24.88-2.62.88-4.07 0-5.18-3.95-9.45-9-9.95zM12 19c-3.87 0-7-3.13-7-7 0-3.53 2.61-6.43 6-6.92V2.05c-5.06.5-9 4.76-9 9.95 0 5.52 4.48 10 10 10s10-4.48 10-10c0-1.18-.21-2.31-.6-3.38l-2.6 1.53c.3.79.48 1.64.48 2.54 0 3.87-3.13 7-7 7z" />
+          </svg>
+          <h3>Tối ưu Tốc độ</h3>
+          <p>Đạt 90+ điểm Lighthouse, lazy-load, critical-css, HTTP/2.</p>
+        </article>
+
+        <article class="service__card">
+          <svg class="service__icon" viewBox="0 0 24 24">
+            <path
+              d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z" />
+          </svg>
+          <h3>Responsive & PWA</h3>
+          <p>Mobile-first, đa thiết bị, có thể nâng cấp thành PWA.</p>
+        </article>
+      </div>
+      <div class="workflow">
+        <h3>Quy trình 3 bước</h3>
+        <ol>
+          <li>Khảo sát & wireframe trong 24 h</li>
+          <li>Thiết kế & dev song song 5 ngày</li>
+          <li>Test – bàn giao – bảo hành vĩnh viễn</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CTA -->
+  <section class="cta">
+    <div class="container cta__box">
+      <h2>Sẵn sàng khởi đầu?</h2>
+      <p class="cta-desc">
+        Nhận báo giá trong 24 giờ – không ràng buộc. <br>
+        Hotline: <a href="tel:+84787690640">+84 787 690 640</a> <br>
+        Email: <a href="mailto:hello@tudaweb.vn">tuandat22011997@gmail.com</a>
+        <span class="cta__gift">🎁 Tặng 1 năm hosting & SSL cho 50 khách hàng đầu tiên tháng này!</span>
+      </p>
+      <button id="openCtaPopup" class="btn btn--primary">Gửi yêu cầu</button>
+    </div>
+  </section>
+
+  <!-- POPUP CTA -->
+  <div id="ctaPopup" class="popup-overlay">
+    <div class="popup-box">
+      <button id="closeCtaPopup" class="popup-close">&times;</button>
+      <h2 class="popup-title">Bạn có dự án?</h2>
+      <p class="popup-desc">Để lại thông tin, chúng tôi sẽ liên hệ trong 24 giờ.</p>
+
+      <form id="ctaForm" onsubmit="sendCtaPopup(event)">
+        <input type="text" name="name" placeholder="Họ tên" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Mô tả dự án" rows="3" required></textarea>
+        <button type="submit" class="btn btn--primary w-100">Gửi yêu cầu</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TuDaWeb – Thiết kế web hiện đại, bảo hành trọn đời.</p>
+      <p>Made with ❤️ in Viet Nam | PageSpeed 95+ | No WordPress</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
